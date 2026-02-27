@@ -1,0 +1,409 @@
+.home-page {
+  font-family: "Segoe UI", sans-serif;
+  color: #f2f3f5;
+  background: #0f0f11;
+  padding: 24px 0 40px;
+}
+
+
+.wf-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  padding: 28px 4% 34px;
+  background: #1a1b1f;
+  margin: 0 4%;
+  border-radius: 0 0 16px 16px;
+  align-items: center;
+}
+
+.wf-social {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+}
+
+.wf-follow {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #6f6f6f;
+}
+
+.wf-hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wf-kicker {
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: #d22f2f;
+}
+
+.wf-hero-content h1 {
+  margin: 0;
+  font-size: 40px;
+  color: #ffffff;
+}
+
+.wf-subtitle {
+  max-width: 360px;
+  color: #c7cbd4;
+  font-size: 13px;
+}
+
+
+.wf-dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.wf-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #bdbdbd;
+}
+
+.wf-dot.active {
+  background: #1f1f1f;
+}
+
+.wf-hero-image {
+  width: 100%;
+  height: 280px;
+  background: #111217;
+  border: 1px solid #2b2d33;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-slider {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-slider img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: heroSlide 15s infinite;
+}
+
+.hero-slider img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.hero-slider img:nth-child(2) {
+  animation-delay: 5s;
+}
+
+.hero-slider img:nth-child(3) {
+  animation-delay: 10s;
+}
+
+.hero-slider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(15, 15, 17, 0.65),
+    rgba(15, 15, 17, 0.15)
+  );
+}
+
+@keyframes heroSlide {
+  0%,
+  26% {
+    opacity: 1;
+  }
+  33%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-perks {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #c7cbd4;
+}
+
+.hero-perks p {
+  margin: 4px 0 0;
+}
+
+.wf-collections {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 18px;
+  margin: 26px 4% 0;
+}
+
+.wf-collection-card {
+  background: #e3e3e3;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.wf-collection-card.large {
+  justify-content: space-between;
+  min-height: 220px;
+}
+
+.wf-collection-card.wide {
+  justify-content: space-between;
+}
+
+.wf-collection-card.small {
+  flex: 1;
+  min-height: 120px;
+}
+
+.wf-collection-image {
+  background: #f0f0f0;
+  border: 1px solid #c9c9c9;
+  border-radius: 10px;
+}
+
+.wf-collection-image.large {
+  width: 180px;
+  height: 180px;
+}
+
+.wf-collection-image.small {
+  width: 80px;
+  height: 80px;
+}
+
+.wf-collection-image.tiny {
+  width: 60px;
+  height: 60px;
+}
+
+.wf-collection-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.wf-collection-row {
+  display: flex;
+  gap: 18px;
+}
+
+.wf-mini {
+  margin: 6px 0 8px;
+  font-size: 12px;
+  color: #6f6f6f;
+}
+
+.wf-trendy {
+  margin: 28px 4% 10px;
+  text-align: center;
+}
+
+.wf-trendy h2 {
+  margin: 0 0 10px;
+  color: #f2f3f5;
+  text-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
+
+.section-sub {
+  margin: 0;
+  color: #c7cbd4;
+  font-size: 13px;
+}
+
+.wf-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+.wf-tabs button {
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9aa0aa;
+  padding-bottom: 4px;
+}
+
+.wf-tabs button.active {
+  color: #f2f3f5;
+  border-bottom: 2px solid #d22f2f;
+}
+
+.card-grid {
+  padding: 10px 4% 18px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.wf-load-more {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.promo-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 20px 4%;
+}
+
+.promo-card {
+  background: #1a1b1f;
+  border-radius: 16px;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 12px;
+  align-items: center;
+}
+
+.promo-card h3 {
+  margin: 0 0 6px;
+  color: #f2f3f5;
+  text-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
+
+.promo-card p {
+  margin: 0 0 12px;
+  color: #d0d3db;
+  font-size: 13px;
+  text-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+.promo-image {
+  width: 100%;
+  height: 140px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #2b2d33;
+}
+
+.promo-left {
+  background-image: url("https://images.mrshopplus.com/416368003606552/DTB_proProduct/2023-08-23/ravoony_gloss_crystal_white_car_vinyl_wrap_dodge_challenger_wrap_191CB831B951E.jpg?x-oss-process=image/auto-orient,1/resize,m_pad,w_1000,h_1000,color_272727/format,webp");
+}
+
+.promo-right {
+  background-image: url("https://tse1.mm.bing.net/th/id/OIP.f4Qr80nwHz1RG3o8FFHE_wHaD4?pid=Api&P=0&h=220");
+}
+
+.mid-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+  padding: 0 4% 24px;
+}
+
+.category-panel,
+.review-panel {
+  background: #1a1b1f;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid #2b2d33;
+  color: #e6e7eb;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.category-card {
+  text-align: center;
+  font-size: 13px;
+}
+
+.category-image {
+  height: 110px;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  border: 1px solid #2b2d33;
+  margin-bottom: 8px;
+}
+
+.category-image.cookware {
+  background-image: url("https://cdn.shopify.com/s/files/1/0720/8406/2487/files/2_887591f6-7ed4-4f26-a27f-8db69d8f191f_1024x1024.jpg?v=1713000627");
+}
+
+.category-image.bakeware {
+  background-image: url("http://tampaautowraps.com/wp-content/uploads/Dodge-Challenger-Purple.png");
+}
+
+.category-image.tools {
+  background-image: url("https://i.pinimg.com/originals/22/4d/6a/224d6a412c494f1ac1c1c621a2e3de81.jpg");
+}
+
+.review-card {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #111217;
+  border: 1px solid #2b2d33;
+  font-size: 13px;
+  color: #c7cbd4;
+}
+
+.review-card .stars {
+  color: #d22f2f;
+  margin-bottom: 6px;
+}
+
+
+@media (max-width: 980px) {
+  .wf-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-row {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-card {
+    grid-template-columns: 1fr;
+  }
+
+  .mid-row {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}
